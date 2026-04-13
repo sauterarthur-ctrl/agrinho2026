@@ -1,149 +1,49 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agro Forte | Futuro Sustentável</title>
-    <!-- Link para o arquivo CSS externo -->
-    <link rel="stylesheet" href="estilo.css">
-    <!-- Fonte do Google Fonts para um visual mais moderno -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Biblioteca de Ícones (Font Awesome) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>AgroForte | Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- Cabeçalho e Navegação -->
-    <header>
-        <nav class="navbar">
-            <div class="container">
-                <div class="logo">
-                    <i class="fas fa-tractor"></i> Agro<span>Forte</span>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="#home" class="nav-link active">Início</a></li>
-                    <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
-                    <li><a href="#praticas" class="nav-link">Práticas Sustentáveis</a></li>
-                    <li><a href="#contato" class="nav-link">Contato</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </div>
+    <header id="navbar">
+        <div class="logo">AGRO<span>FORTE</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#tecnologia">Tecnologia</a></li>
+                <li><button id="btn-contato">Fale Conosco</button></li>
+            </ul>
         </nav>
     </header>
 
-    <!-- Conteúdo Principal -->
-    <main>
-        <!-- Seção Hero / Início -->
-        <section id="home" class="hero">
-            <div class="hero-overlay"></div>
-            <div class="container hero-content">
-                <h1 class="fade-in">Agro Forte, <span class="texto-destaque">Futuro Sustentável</span></h1>
-                <p class="fade-in-up">Cultivando hoje a tecnologia e o respeito pela terra para alimentar as gerações de amanhã.</p>
-                <a href="#praticas" class="btn btn-primary fade-in-up">Conheça Nossas Soluções</a>
-            </div>
-        </section>
-
-        <!-- Seção Sobre -->
-        <section id="sobre" class="sobre section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Raízes Fortes, <span>Visão de Futuro</span></h2>
-                    <p>Unimos a força do agronegócio tradicional com as mais modernas técnicas de sustentabilidade.</p>
-                </div>
-                <div class="sobre-grid">
-                    <div class="sobre-card">
-                        <i class="fas fa-seedling"></i>
-                        <h3>Manejo Inteligente</h3>
-                        <p>Redução de insumos químicos e uso de bioinsumos para preservar a biodiversidade do solo.</p>
-                    </div>
-                    <div class="sobre-card">
-                        <i class="fas fa-solar-panel"></i>
-                        <h3>Energia Limpa</h3>
-                        <p>Implementação de painéis solares e biodigestores para tornar a propriedade autossuficiente em energia.</p>
-                    </div>
-                    <div class="sobre-card">
-                        <i class="fas fa-droplet"></i>
-                        <h3>Água é Vida</h3>
-                        <p>Sistemas de irrigação por gotejamento e captação de água da chuva para evitar desperdícios.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Práticas Sustentáveis (Destaque) -->
-        <section id="praticas" class="praticas section-padding bg-light">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Inovação que <span>Transforma o Campo</span></h2>
-                </div>
-                <div class="praticas-grid">
-                    <div class="pratica-item">
-                        <img src="https://images.pexels.com/photos/2252584/pexels-photo-2252584.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Agricultura de Precisão com Drone" onerror="this.src='https://placehold.co/600x400/2ecc71/white?text=Agricultura+de+Precisao'">
-                        <div class="pratica-texto">
-                            <h3>Agricultura de Precisão</h3>
-                            <p>Uso de drones e GPS para aplicar a quantidade exata de adubo e água, otimizando recursos e aumentando a produtividade.</p>
-                        </div>
-                    </div>
-                    <div class="pratica-item">
-                        <img src="https://images.pexels.com/photos/7656723/pexels-photo-7656723.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Integração Lavoura-Pecuária-Floresta" onerror="this.src='https://placehold.co/600x400/27ae60/white?text=ILPF'">
-                        <div class="pratica-texto">
-                            <h3>Sistema ILPF</h3>
-                            <p>Integração Lavoura-Pecuária-Floresta. Recupera pastagens degradadas, captura carbono e diversifica a renda do produtor.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Contador de Impacto (JavaScript) -->
-                <div class="impacto-container">
-                    <div class="impacto-box">
-                        <span class="numero-contador" data-alvo="95">0</span><span>%</span>
-                        <p>Menos desperdício de água</p>
-                    </div>
-                    <div class="impacto-box">
-                        <span class="numero-contador" data-alvo="30">0</span><span>%</span>
-                        <p>Redução na emissão de CO2</p>
-                    </div>
-                    <div class="impacto-box">
-                        <span class="numero-contador" data-alvo="100">0</span><span>%</span>
-                        <p>Rastreabilidade da produção</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Newsletter / Contato -->
-        <section id="contato" class="contato section-padding">
-            <div class="container contato-container">
-                <div class="contato-texto">
-                    <h2>Faça parte do <span>Agro do Amanhã</span></h2>
-                    <p>Receba notícias, dicas de sustentabilidade e as últimas inovações do campo diretamente no seu e-mail.</p>
-                </div>
-                <form id="form-newsletter" class="contato-form">
-                    <input type="text" id="nome" placeholder="Seu Nome" required>
-                    <input type="email" id="email" placeholder="Seu melhor e-mail" required>
-                    <button type="submit" class="btn btn-secundario">Inscrever-se <i class="fas fa-arrow-right"></i></button>
-                    <div id="mensagem-form" class="form-mensagem"></div>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <!-- Rodapé -->
-    <footer class="rodape">
-        <div class="container">
-            <p>&copy; 2025 Agro Forte - Todos os direitos reservados. Cultivando um futuro sustentável.</p>
-            <div class="social-links">
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-            </div>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>O Campo é a nossa Força, a <br><span>Sustentabilidade</span> é o nosso Futuro.</h1>
+            <p>Unindo tecnologia de ponta e respeito à terra para alimentar o amanhã.</p>
+            <a href="#sobre" class="btn-primary">Conheça nossa Visão</a>
         </div>
-    </footer>
+    </section>
 
-    <!-- Link para o arquivo JavaScript externo -->
+    <section id="sobre" class="features">
+        <div class="card">
+            <h3>Produção Consciente</h3>
+            <p>Otimização de recursos hídricos e preservação do solo.</p>
+        </div>
+        <div class="card">
+            <h3>AgroTech 4.0</h3>
+            <p>Monitoramento via satélite e drones para máxima eficiência.</p>
+        </div>
+        <div class="card">
+            <h3>Energia Limpa</h3>
+            <p>Operações movidas por matrizes renováveis e biocombustíveis.</p>
+        </div>
+    </section>
+
     <script src="script.js"></script>
 </body>
 </html>
